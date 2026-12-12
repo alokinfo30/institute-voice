@@ -31,12 +31,12 @@
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
     "react-hook-form": "^7.65.0",
-    "react-router-dom": "^6.15.0",
+    "react-router-dom": "^7.18.7",
     "single-spa": "^6.0.3",
     "single-spa-react": "^6.0.2",
     "webpack": "^5.102.1",
     "webpack-cli": "^6.0.1",
-    "webpack-dev-server": "^5.2.2",
+    "webpack-dev-server": "^6.2.1",
     "zustand": "^5.0.8"
   },
   "devDependencies": {
